@@ -1,0 +1,47 @@
+{
+  "tools": [
+    "biomcp",
+    "gene_cspec",
+    "get",
+    "search",
+    "variant_articles",
+    "variant_erepo",
+    "variant_normalize_car"
+  ],
+  "server_name": "biomcp",
+  "probe_timeout": 120,
+  "annotations": {
+    "biomcp": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "gene_cspec": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "get": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "search": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "variant_articles": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "variant_erepo": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    },
+    "variant_normalize_car": {
+      "readOnlyHint": true,
+      "destructiveHint": false
+    }
+  },
+  "probe_env": {
+    "HOME": "{tmp}",
+    "XDG_CACHE_HOME": "{tmp}/cache"
+  }
+}

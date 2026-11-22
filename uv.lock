@@ -1,0 +1,26 @@
+version = 1
+revision = 5
+requires-python = ">=3.11"
+
+[[package]]
+name = "biomcp-cli"
+version = "0.9.3"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6e/8c/bf55b7d214dbb7e547982869856fa43b410dc2f6fe5f0422b45a51b7f9fe/biomcp_cli-0.9.3-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:77a152f7cf1b7e6e81f8f0ef85c4141668cf99159659065447ec75daf9403eeb", size = 17273618, upload-time = "2026-10-18T18:24:09.891Z" },
+    { url = "https://files.pythonhosted.org/packages/65/00/79df792ed055b50a44c121ec177cc067b9228630a4238848922ec3a25bc2/biomcp_cli-0.9.3-py3-none-macosx_11_0_arm64.whl", hash = "sha256:0627961e2b6447c911720de4f737483821b7d21c6f7dfb68e5546c9940a10fa0", size = 16055378, upload-time = "2026-10-18T18:24:12.283Z" },
+    { url = "https://files.pythonhosted.org/packages/40/90/cab885622629dd2323e3b932e0f23f3b2a82b98af4324eb3a300ca1e31a7/biomcp_cli-0.9.3-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:180bf35ac8e325839be397b13be647d9accb92e64e547518036936a141b4f11c", size = 16335993, upload-time = "2026-10-18T18:24:14.382Z" },
+    { url = "https://files.pythonhosted.org/packages/82/a3/79688cb65080f0669939d1d6d39af96fcf44a2174cef5a66d03874a6d34b/biomcp_cli-0.9.3-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:7432e77b0f224a03048aaaa2e3105cc7f73391f5521137bcd731a470f73c5b9a", size = 17553402, upload-time = "2026-10-18T18:24:16.633Z" },
+    { url = "https://files.pythonhosted.org/packages/75/30/41222574ea009ce41eb9c042addef77d3d7a41629966fba4600384b87d93/biomcp_cli-0.9.3-py3-none-win_amd64.whl", hash = "sha256:cf4fb9e50c5a70a002bf0495268129caba229947b0bb8aa9061a680e01afdad3", size = 18127942, upload-time = "2026-10-18T18:24:18.8Z" },
+]
+
+[[package]]
+name = "biomcpagent"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "biomcp-cli" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "biomcp-cli", specifier = "==0.9.3" }]

@@ -1,0 +1,17 @@
+BioMCPAgent
+Copyright 2026 Baranzini Lab, University of California, San Francisco
+
+Licensed under the Apache License, Version 2.0.
+
+This extension installs and starts BioMCP 0.9.3
+(https://github.com/genomoncology/biomcp), Copyright (c) 2025 Ian Maurer,
+licensed under the MIT License, from its biomcp-cli wheel on PyPI. uv.lock
+pins the wheel for each platform by SHA-256. No part of BioMCP is included in
+this bundle. BioMCP's binary statically links Rust crates under its own
+cargo-deny policy (Apache-2.0, MIT, BSD-2-Clause, BSD-3-Clause, ISC, MPL-2.0,
+Zlib, and named exceptions under CC0-1.0, CDLA-Permissive-2.0, BSL-1.0 and
+Unicode-3.0).
+
+The data BioMCP returns comes from its upstream sources, whose own terms
+govern its use; some restrict commercial or clinical use. See
+https://github.com/genomoncology/biomcp/blob/v0.9.3/docs/reference/source-licensing.md

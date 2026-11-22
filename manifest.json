@@ -1,0 +1,68 @@
+{
+  "name": "biomcpagent",
+  "display_name": "BioMCP",
+  "description": "Read-only search across public biomedical sources through BioMCP 0.9.3: genes, variants, trials, articles, drugs, diseases and pathways (PubMed, Europe PMC, PubTator, ClinVar, MyVariant, MyGene, ClinicalTrials.gov, OncoKB, openFDA, Reactome, cBioPortal). Each source's own terms govern the data it returns.",
+  "version": "0.1.0",
+  "entry_point": "biomcpagent",
+  "repository": "https://github.com/BaranziniLab/BioMCPAgent",
+  "license": "Apache-2.0",
+  "tools_count": 7,
+  "env_vars": [
+    {
+      "key": "NCBI_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "NCBI API key for ClinVar, PubMed, PubTator and PMC (higher rate limits); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "S2_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "Semantic Scholar API key (optional; improves article citation helpers); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "OPENFDA_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "openFDA API key (higher rate limits); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "NCI_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "NCI Clinical Trials Search API key (trial search with source nci); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "ONCOKB_TOKEN",
+      "required": false,
+      "auto_propagate": false,
+      "description": "OncoKB token (therapy and evidence levels for variants); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "DISGENET_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "DisGeNET API key (scored gene and disease associations); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "ALPHAGENOME_API_KEY",
+      "required": false,
+      "auto_propagate": false,
+      "description": "AlphaGenome API key (variant effect prediction); sent only to that service",
+      "secret": true
+    },
+    {
+      "key": "BIOMCP_DISABLE_SOURCES",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Sources to turn off, comma separated, for example kegg or commercial-restricted",
+      "secret": false
+    }
+  ]
+}

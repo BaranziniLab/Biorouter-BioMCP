@@ -2,7 +2,7 @@
   "name": "biomcpagent",
   "display_name": "BioMCP",
   "description": "Read-only search across public biomedical sources through BioMCP 0.9.3: genes, variants, trials, articles, drugs, diseases and pathways (PubMed, Europe PMC, PubTator, ClinVar, MyVariant, MyGene, ClinicalTrials.gov, OncoKB, openFDA, Reactome, cBioPortal). Each source's own terms govern the data it returns.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry_point": "biomcpagent",
   "repository": "https://github.com/BaranziniLab/BioMCPAgent",
   "license": "Apache-2.0",
@@ -64,5 +64,10 @@
       "description": "Sources to turn off, comma separated, for example kegg or commercial-restricted",
       "secret": false
     }
-  ]
+  ],
+  "credits": {
+    "origin": "third-party",
+    "line": "Runs BioMCP 0.9.3 by Ian Maurer (MIT); extension by the Baranzini Lab.",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }

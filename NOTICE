@@ -3,15 +3,30 @@ Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
 
-This extension installs and starts BioMCP 0.9.3
-(https://github.com/genomoncology/biomcp), Copyright (c) 2025 Ian Maurer,
-licensed under the MIT License, from its biomcp-cli wheel on PyPI. uv.lock
-pins the wheel for each platform by SHA-256. No part of BioMCP is included in
-this bundle. BioMCP's binary statically links Rust crates under its own
-cargo-deny policy (Apache-2.0, MIT, BSD-2-Clause, BSD-3-Clause, ISC, MPL-2.0,
-Zlib, and named exceptions under CC0-1.0, CDLA-Permissive-2.0, BSL-1.0 and
-Unicode-3.0).
+This extension installs and starts BioMCP 0.9.3 from its biomcp-cli wheel on
+PyPI. uv.lock pins the wheel for each platform by SHA-256. No part of BioMCP
+is included in this bundle. BioMCP's binary statically links Rust crates under
+its own cargo-deny policy (Apache-2.0, MIT, BSD-2-Clause, BSD-3-Clause, ISC,
+MPL-2.0, Zlib, and named exceptions under CC0-1.0, CDLA-Permissive-2.0, BSL-1.0
+and Unicode-3.0).
 
-The data BioMCP returns comes from its upstream sources, whose own terms
-govern its use; some restrict commercial or clinical use. See
+The data BioMCP returns comes from its upstream sources, whose own terms govern
+its use; some restrict commercial or clinical use. See
 https://github.com/genomoncology/biomcp/blob/v0.9.3/docs/reference/source-licensing.md
+
+Components
+
+This extension copies from, bundles, launches or depends on the components
+below, as each one's first line says. Each keeps its own copyright and licence.
+
+* BioMCP, version 0.9.3, installed as a dependency and launched at run time
+  https://github.com/genomoncology/biomcp
+  Copyright (c) 2025 Ian Maurer
+  Licence: MIT
+  Credit: Ian Maurer
+  biomcp-cli wheel installed from PyPI, pinned by SHA-256, and launched by the extension; not bundled
+
+Sources, data and services, and the people behind them: the "Provenance and
+credits" section of README.md.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.

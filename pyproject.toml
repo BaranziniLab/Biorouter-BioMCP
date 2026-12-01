@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "biomcpagent"
-version = "0.1.0"
+version = "0.1.1"
 description = "Biorouter extension that launches BioMCP 0.9.3, a read-only MCP server over public biomedical sources."
 readme = "README.md"
 license = {text = "Apache-2.0"}

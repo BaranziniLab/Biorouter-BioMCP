@@ -1,4 +1,6 @@
-# BioMCP for Biorouter
+# BioMCP
+
+A Biorouter extension for BioMCP.
 
 Read-only search across public biomedical sources through
 [BioMCP](https://github.com/genomoncology/biomcp) 0.9.3: genes, variants,
@@ -7,9 +9,9 @@ lookups that pivot from one to another (PubMed, Europe PMC, PubTator, ClinVar,
 MyVariant, MyGene, ClinicalTrials.gov, OncoKB, openFDA, Reactome, cBioPortal
 and more).
 
-Current version: **0.1.1**
+Current version: **0.1.2**
 
-This is a Biorouter extension (a `.brxt` bundle). Install it from BAAM in
+It is packaged as a `.brxt` bundle. Install it from BAAM in
 Biorouter, or from a file:
 
 ```bash
@@ -71,12 +73,12 @@ macOS); `BIOMCP_CACHE_DIR` moves it.
 
 ## How it relates to other BAAM extensions
 
-- **LiteratureAgent** is the bibliographic search (OpenAlex, Crossref, PubMed, Semantic
+- **Literature Search** is the bibliographic search (OpenAlex, Crossref, PubMed, Semantic
   Scholar, bioRxiv, Unpaywall). Use BioMCP for entity-centred questions (this gene,
-  this variant, trials for this condition) and LiteratureAgent for search over the
+  this variant, trials for this condition) and Literature Search for search over the
   literature itself.
 - **Public Bio Databases** looks up identifiers and sequences (NCBI E-utilities and
-  BLAST, UniProt, Ensembl, ClinPGx). BioMCP replaces ClinicalVariantAgent for ClinVar
+  BLAST, UniProt, Ensembl, ClinPGx). BioMCP replaces Clinical Variant for ClinVar
   and MyVariant.
 
 ## Development

@@ -2,9 +2,9 @@
   "name": "biomcpagent",
   "display_name": "BioMCP",
   "description": "Read-only search across public biomedical sources through BioMCP 0.9.3: genes, variants, trials, articles, drugs, diseases and pathways (PubMed, Europe PMC, PubTator, ClinVar, MyVariant, MyGene, ClinicalTrials.gov, OncoKB, openFDA, Reactome, cBioPortal). Each source's own terms govern the data it returns.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "entry_point": "biomcpagent",
-  "repository": "https://github.com/BaranziniLab/BioMCPAgent",
+  "repository": "https://github.com/BaranziniLab/biorouter-biomcp",
   "license": "Apache-2.0",
   "tools_count": 7,
   "env_vars": [

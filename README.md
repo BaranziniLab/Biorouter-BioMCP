@@ -20,6 +20,8 @@ biorouter extension install dist/biomcpagent.brxt
 
 ## Data terms
 
+Use BioMCP data for research only.
+
 BioMCP retrieves data from upstream sources, and **each source's own terms govern
 how you may use what it returns**. Some restrict commercial or clinical use (KEGG
 distinguishes academic from other use, for example). Check the
@@ -35,9 +37,8 @@ silicon and Intel), Linux (x86_64 and arm64, glibc 2.28 or later) and Windows
 The launcher finds that binary in the extension's own environment and starts
 `biomcp mcp`.
 
-Before it starts BioMCP, the launcher removes every `BIOMCP_*` variable that would
-point BioMCP at another host (`*_BASE`, `*_URL`, `*_ORIGIN` and test fixtures), so a
-key you set is only ever sent to the service it belongs to.
+Before starting BioMCP, the launcher removes environment variables that match
+its BioMCP endpoint override and test fixture patterns.
 
 ## Tools
 

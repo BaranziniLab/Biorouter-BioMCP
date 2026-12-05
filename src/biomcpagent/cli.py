@@ -1,4 +1,4 @@
-"""Command line entry point for BioMCPAgent (the manifest's entry_point)."""
+"""Command line entry point for the BioMCP extension."""
 
 import sys
 

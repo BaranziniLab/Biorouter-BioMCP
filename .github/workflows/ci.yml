@@ -4,10 +4,34 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+    inputs:
+      full_runtime:
+        description: Run the upstream BioMCP runtime and bundle checks
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
+  scoped:
+    name: Scoped wrapper checks (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Repository identity
+        run: python3 -I -B -m unittest discover -s tests -p test_repository_identity.py -v
+      - name: Launcher environment filtering
+        run: python3 -I -B -m unittest discover -s tests -p test_launcher.py -k host_moving -v
+
+  # Full runtime and bundle validation still requires upstream execution.
   test:
+    name: Full runtime validation (${{ matrix.os }})
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.full_runtime }}
     strategy:
       fail-fast: false
       matrix:

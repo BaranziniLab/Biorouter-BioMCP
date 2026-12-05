@@ -7,9 +7,8 @@ binary installed in its own environment and replace itself with
 ``biomcp mcp``. BioMCP's MCP mode is read only: it refuses mutations, binary
 downloads and self-update.
 
-Before it starts BioMCP, the launcher removes every variable that would point
-BioMCP at another host (``BIOMCP_*_BASE``, ``*_URL``, ``*_ORIGIN`` and test
-fixtures), so an API key you set always goes to the service it belongs to.
+Before it starts BioMCP, the launcher filters environment variables whose names
+match its BioMCP endpoint and test fixture patterns.
 """
 
 from __future__ import annotations
@@ -28,7 +27,7 @@ REDIRECTING = re.compile(r"^BIOMCP_(?:TEST_.*|.*FIXTURE.*|.*_(?:BASE|BASE_URL|UR
 
 
 def scrubbed_environment(environ: Mapping[str, str]) -> dict[str, str]:
-    """The environment BioMCP gets: everything except variables that move a host."""
+    """Copy the environment with matching BioMCP overrides removed."""
 
     return {key: value for key, value in environ.items() if not REDIRECTING.match(key)}
 

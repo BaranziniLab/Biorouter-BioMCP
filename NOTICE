@@ -1,4 +1,4 @@
-BioMCPAgent
+BioMCP
 Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
@@ -24,6 +24,7 @@ below, as each one's first line says. Each keeps its own copyright and licence.
   Copyright (c) 2025 Ian Maurer
   Licence: MIT
   Credit: Ian Maurer
+  People: Justin Yeakley, Anibee Zingalis (authors in BioMCP's CITATION.cff at v0.9.3)
   biomcp-cli wheel installed from PyPI, pinned by SHA-256, and launched by the extension; not bundled
 
 Sources, data and services, and the people behind them: the "Provenance and

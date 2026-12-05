@@ -3,8 +3,7 @@
     uv run python scripts/version.py 0.3.0
 
 It rewrites manifest.json, pyproject.toml, src/<package>/__init__.py and the
-README's "Current version" line. The User-Agent the extension sends is built
-from __version__, so it moves with them. It refuses a version that does not move
+README's "Current version" line. It refuses a version that does not move
 forward. Then run uv lock, the tests and scripts/build_brxt.py before tagging
 v<version>.
 """

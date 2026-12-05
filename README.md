@@ -55,7 +55,7 @@ approval runs them without asking:
 
 ## Settings
 
-All are optional. Each key is secret and goes only to its own service.
+All settings are optional. API keys and tokens are marked secret.
 
 | Variable | Secret | Purpose |
 | --- | --- | --- |

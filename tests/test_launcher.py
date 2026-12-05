@@ -1,4 +1,4 @@
-"""The launcher: the pinned binary, and keys that cannot be sent to another host."""
+"""Check the launcher's binary pin and environment filter."""
 
 import os
 import sys
